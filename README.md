@@ -110,6 +110,10 @@ Open `http://localhost:5173` in your browser.
 
 - **Demo Video**: [Watch ClientFlow Demo](demo/clientflow%20demo.mp4)
 
+
+https://github.com/user-attachments/assets/cdb58b82-8df1-40ff-a0f6-5c295bfbe7c3
+
+
 ---
 
 ## Testing & Known Limitations
